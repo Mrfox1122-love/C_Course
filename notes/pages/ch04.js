@@ -494,7 +494,7 @@ BMI = 20.8</pre></div></div></details>
       </div>
       <div class="fb">C 先把 a 轉成 5.0 再除，得到 2.5。B 是先整數除得到 2 才轉，結果是 2.0。</div>
     </div><!--/quiz-->
-    <div class="done-row"><button type="button" class="btn" data-done="ch4">我讀完本章了</button><a href="#ch5" data-go="ch5">下一章：運算式與運算子</a></div>
+    <div class="done-row"><button type="button" class="btn" data-done="ch4">我讀完本章了</button><a href="game.html#ch4" target="_blank" rel="noopener">到遊戲練習第 4 章</a><a href="#ch5" data-go="ch5">下一章：運算式與運算子</a></div>
   </div>
 </section>
 `.trim());

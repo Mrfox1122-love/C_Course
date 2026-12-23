@@ -680,7 +680,7 @@ odd</pre></div></div></details>
       </div>
       <div class="fb">偶數除以 2 餘 0。A 是商不是餘數；C 用了單個 =，那是指定，會編譯錯誤；D 的 == 比 &amp; 優先，意思完全不同。</div>
     </div><!--/quiz-->
-    <div class="done-row"><button type="button" class="btn" data-done="ch5">我讀完本章了</button><a href="#ch6" data-go="ch6">下一章：流程指令及迴圈</a></div>
+    <div class="done-row"><button type="button" class="btn" data-done="ch5">我讀完本章了</button><a href="game.html#ch5" target="_blank" rel="noopener">到遊戲練習第 5 章</a><a href="#ch6" data-go="ch6">下一章：流程指令及迴圈</a></div>
   </div>
 </section>
 `.trim());

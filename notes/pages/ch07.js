@@ -920,7 +920,7 @@ HELLO</pre></div></div></details>
       </div>
       <div class="fb">索引從 0 開始，10 格就是 0～9。用到 a[10] 就越界了，而且編譯器不會提醒你。</div>
     </div><!--/quiz-->
-    <div class="done-row"><button type="button" class="btn" data-done="ch7">我讀完本章了</button><a href="#ch8" data-go="ch8">下一章：公用函式及函式</a></div>
+    <div class="done-row"><button type="button" class="btn" data-done="ch7">我讀完本章了</button><a href="game.html#ch7" target="_blank" rel="noopener">到遊戲練習第 7 章</a><a href="#ch8" data-go="ch8">下一章：公用函式及函式</a></div>
   </div>
 </section>
 `.trim());

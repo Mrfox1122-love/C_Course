@@ -958,7 +958,7 @@ gcd(17, 5)  = 1</pre></div></div></details>
       </div>
       <div class="fb">編譯器從上往下讀，要先看到原型或定義才能檢查呼叫對不對。C++ 一定報錯；C 依編譯器版本是錯誤或警告。</div>
     </div><!--/quiz-->
-    <div class="done-row"><button type="button" class="btn" data-done="ch8">我讀完本章了</button><a href="#ch9" data-go="ch9">下一章：結構及類別</a></div>
+    <div class="done-row"><button type="button" class="btn" data-done="ch8">我讀完本章了</button><a href="game.html#ch8" target="_blank" rel="noopener">到遊戲練習第 8 章</a><a href="#ch9" data-go="ch9">下一章：結構及類別</a></div>
   </div>
 </section>
 `.trim());

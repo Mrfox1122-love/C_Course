@@ -1,79 +1,30 @@
 <!DOCTYPE html>
-<html lang="zh-Hant" data-lang="c" data-theme="light">
+<html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>程式設計實習 · C / C++ 從零開始</title>
-<meta name="claude:search" content="給高職一年級的 C 語言入門互動講義，九章從程式設計概念、Code::Blocks、變數、運算子、迴圈、陣列指標、函式到結構與類別。讀者可以一鍵切換 C 或 C++ 版本的程式碼，逐步展開例題，做隨堂小測和綜合題庫。版面是白底的編輯式講義，左側章節目錄，程式區有執行結果。">
-<link rel="stylesheet" href="assets/style.css">
+<title>程式設計實習：C 語言</title>
+<link rel="icon" href="assets/fox.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@700;900&display=swap">
+<link rel="stylesheet" href="home/style.css">
 </head>
 <body>
-<div class="prog"><i id="progBar"></i></div>
-<header class="topbar">
-  <button type="button" class="menu-btn" id="menuBtn" aria-label="目錄">目錄</button>
-  <span class="topbar-title">程式設計實習</span>
-  <div class="lang-switch small" role="group" aria-label="語言版本">
-    <button type="button" data-setlang="c">C</button><button type="button" data-setlang="cpp">C++</button>
-  </div>
-</header>
-<aside class="side" id="side">
-  <div class="brand">
-    <div class="brand-kicker">程式設計實習 · 高一</div>
-    <h1>C / C++<br>從零開始</h1>
-    <div class="brand-prog"><span id="doneCount">0</span> / 9 章完成</div>
-  </div>
-  <div class="lang-box">
-    <div class="lang-box-lab">程式碼版本</div>
-    <div class="lang-switch" role="group" aria-label="語言版本">
-      <button type="button" data-setlang="c">C 語言</button><button type="button" data-setlang="cpp">C++</button>
-    </div>
-    <p class="lang-hint">全站範例一起切換</p>
-  </div>
-  <nav class="nav">
-    <div class="nav-group">
-      <div class="nav-lab">開始</div>
-      <a href="#home" data-go="home"><span class="nx">00</span>總覽與學習方法<span class="ck"></span></a>
-    </div>
-    <div class="nav-group">
-      <div class="nav-lab">基礎：寫出第一支程式</div>
-      <a href="#ch1" data-go="ch1"><span class="nx">01</span>工場安全與程式應用<span class="ck" data-ck="ch1"></span></a>
-      <a href="#ch2" data-go="ch2"><span class="nx">02</span>C/C++ 程式架構<span class="ck" data-ck="ch2"></span></a>
-      <a href="#ch3" data-go="ch3"><span class="nx">03</span>變數與常數<span class="ck" data-ck="ch3"></span></a>
-      <a href="#ch4" data-go="ch4"><span class="nx">04</span>資料型態<span class="ck" data-ck="ch4"></span></a>
-      <a href="#ch5" data-go="ch5"><span class="nx">05</span>運算式與運算子<span class="ck" data-ck="ch5"></span></a>
-    </div>
-    <div class="nav-group">
-      <div class="nav-lab">進階：控制與結構</div>
-      <a href="#ch6" data-go="ch6"><span class="nx">06</span>流程指令及迴圈<span class="ck" data-ck="ch6"></span></a>
-      <a href="#ch7" data-go="ch7"><span class="nx">07</span>陣列及指標<span class="ck" data-ck="ch7"></span></a>
-      <a href="#ch8" data-go="ch8"><span class="nx">08</span>公用函式及函式<span class="ck" data-ck="ch8"></span></a>
-      <a href="#ch9" data-go="ch9"><span class="nx">09</span>結構及類別<span class="ck" data-ck="ch9"></span></a>
-    </div>
-    <div class="nav-group">
-      <div class="nav-lab">考前收斂</div>
-      <a href="#cheat" data-go="cheat"><span class="nx">A</span>速查與常見錯誤<span class="ck"></span></a>
-      <a href="#drill" data-go="drill"><span class="nx">B</span>綜合練習題庫<span class="ck"></span></a>
-    </div>
-  </nav>
-  <div class="side-foot">
-    <button type="button" class="theme-btn" id="themeBtn">切換深色</button>
-  </div>
-</aside>
-<div class="scrim" id="scrim"></div>
-<main class="main" id="main"></main>
-  <script src="chapters/loader.js"></script>
-  <script src="chapters/home.js"></script>
-  <script src="chapters/ch01.js"></script>
-  <script src="chapters/ch02.js"></script>
-  <script src="chapters/ch03.js"></script>
-  <script src="chapters/ch04.js"></script>
-  <script src="chapters/ch05.js"></script>
-  <script src="chapters/ch06.js"></script>
-  <script src="chapters/ch07.js"></script>
-  <script src="chapters/ch08.js"></script>
-  <script src="chapters/ch09.js"></script>
-  <script src="chapters/cheat.js"></script>
-  <script src="chapters/drill.js"></script>
-  <script src="assets/app.js"></script>
+<main>
+<section class="hero"><img src="assets/fox.webp" alt="披著紅披風的小狐狸"><div>
+<h1>程式設計實習：C 語言</h1>
+<p>對應五南《程式設計實習》九章。講義負責把觀念講清楚，練習遊戲負責讓你動手練到熟。</p></div></section>
+<div class="two">
+<a class="card" href="notes.html"><span class="n">講</span><h2>講義：C / C++ 從零開始</h2><p>九章完整講解、例題、自己試試和隨堂小測。程式碼可以切換 C 或 C++。</p><span class="go">打開講義</span></a>
+<a class="card" href="game.html"><span class="n o">練</span><h2>練習：狐狸的 C 語言課</h2><p>每章先看重點、一行一行執行程式，再做練習題和 60 秒快打。</p><span class="go">開始練習</span></a>
+</div>
+<h3>建議的讀法</h3>
+<ol>
+<li><b>先讀講義的那一章。</b>例題跟著做，最好在 Code::Blocks 實際打一次。</li>
+<li><b>再到遊戲練同一章。</b>先學、練習、快打照順序走。講義每章最下面都有按鈕可以直接過去。</li>
+<li><b>答錯的地方回講義找。</b>遊戲每章都有「講義」按鈕，會打開講義的同一章。</li>
+</ol>
+<footer>進度存在你自己電腦的瀏覽器裡，不會上傳。換電腦或清除瀏覽資料，進度會重來。</footer>
+</main>
 </body>
 </html>

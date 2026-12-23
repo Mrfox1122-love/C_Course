@@ -1,31 +1,24 @@
-// 執行 node bundle.js 可將模組版一鍵打包回單一離線 HTML 檔（方便 LINE 傳給學生）
+// 執行 node bundle.js，把多檔版打包回三個單一 HTML（方便用 LINE 傳給學生）
+// 輸出在 dist/：index.html、notes.html、game.html，三個放在同一個資料夾就能互相連結
 const fs = require('fs');
 const path = require('path');
 
 const root = __dirname;
-const outPath = path.resolve(root, '..', 'C_C++從零開始_修正版.html');
+const out = path.join(root, 'dist');
+const read = f => fs.readFileSync(path.join(root, f), 'utf8').trimEnd();
+const fox = 'data:image/webp;base64,' + fs.readFileSync(path.join(root, 'assets/fox.webp')).toString('base64');
 
-const shell = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
-const css = fs.readFileSync(path.join(root, 'assets', 'style.css'), 'utf8').trimEnd();
-const appJs = fs.readFileSync(path.join(root, 'assets', 'app.js'), 'utf8').trimEnd();
-
-// Read chapter scripts in the exact order listed in index.html
-const scriptMatches = [...shell.matchAll(/<script src="chapters\/([^"]+)"><\/script>/g)]
-  .map(m => m[1])
-  .filter(f => f !== 'loader.js');
-
-const pagesHtml = scriptMatches.map(fname => {
-  const code = fs.readFileSync(path.join(root, 'chapters', fname), 'utf8');
-  let captured = '';
-  const fn = new Function('window', code);
-  fn({ registerStudyPage: (h) => { captured = h; } });
-  return captured;
-}).join('\n\n');
-
-const bundled = shell
-  .replace(/<link rel="stylesheet" href="assets\/style\.css">/, () => '<style>\n' + css + '\n</style>')
-  .replace(/<main class="main" id="main"><\/main>/, () => '<main class="main" id="main">\n' + pagesHtml + '\n</main>')
-  .replace(/(\s*<script src="chapters\/[^"]+"><\/script>)+\s*<script src="assets\/app\.js"><\/script>/, () => '\n<script>\n' + appJs + '\n</script>');
-
-fs.writeFileSync(outPath, bundled, 'utf8');
-console.log('Bundled:', outPath, '(' + Buffer.byteLength(bundled, 'utf8') + ' bytes)');
+fs.mkdirSync(out, { recursive: true });
+for (const page of ['index.html', 'notes.html', 'game.html']) {
+  const html = read(page)
+    // 只處理本機檔案，Google Fonts 等 https 連結保持原樣
+    .replace(/<link rel="stylesheet" href="(?!https?:)([^"]+)">/g, (_, f) => '<style>\n' + read(f) + '\n</style>')
+    .replace(/<script src="(?!https?:)([^"]+)"><\/script>/g, (_, f) => {
+      const code = read(f);
+      if (/<\/script/i.test(code)) throw new Error(f + ' 裡面有 </script，不能直接內嵌');
+      return '<script>\n' + code + '\n</script>';
+    })
+    .replaceAll('assets/fox.webp', () => fox);
+  fs.writeFileSync(path.join(out, page), html + '\n', 'utf8');
+  console.log('dist/' + page, Buffer.byteLength(html, 'utf8') + ' bytes');
+}

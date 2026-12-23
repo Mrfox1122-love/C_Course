@@ -903,7 +903,7 @@ max = 47</pre></div></div></details>
       </div>
       <div class="fb">迴圈裡沒有 i++，i 永遠是 0，條件永遠成立，變成無窮迴圈。按 Ctrl + C 結束。</div>
     </div><!--/quiz-->
-    <div class="done-row"><button type="button" class="btn" data-done="ch6">我讀完本章了</button><a href="#ch7" data-go="ch7">下一章：陣列及指標</a></div>
+    <div class="done-row"><button type="button" class="btn" data-done="ch6">我讀完本章了</button><a href="game.html#ch6" target="_blank" rel="noopener">到遊戲練習第 6 章</a><a href="#ch7" data-go="ch7">下一章：陣列及指標</a></div>
   </div>
 </section>
 `.trim());

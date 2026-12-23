@@ -697,7 +697,7 @@ Dan needs help (59)
       </div>
       <div class="fb">建構子沒有回傳型別，名字和類別一樣，宣告物件時自動執行。通常放在 public，否則外面無法建立物件。</div>
     </div><!--/quiz-->
-    <div class="done-row"><button type="button" class="btn" data-done="ch9">我讀完本章了</button><a href="#cheat" data-go="cheat">接著看：速查與常見錯誤</a></div>
+    <div class="done-row"><button type="button" class="btn" data-done="ch9">我讀完本章了</button><a href="game.html#ch9" target="_blank" rel="noopener">到遊戲練習第 9 章</a><a href="#cheat" data-go="cheat">接著看：速查與常見錯誤</a></div>
   </div>
 </section>
 `.trim());

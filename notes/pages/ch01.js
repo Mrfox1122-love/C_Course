@@ -179,7 +179,7 @@ window.registerStudyPage(String.raw`
       </div>
       <div class="fb">串接延長線容易過載起火；飲料打翻會讓電路短路；機殼不要自己拆。有異狀立刻停止、報告老師才對。</div>
     </div><!--/quiz-->
-    <div class="done-row"><button type="button" class="btn" data-done="ch1">我讀完本章了</button><a href="#ch2" data-go="ch2">下一章：C/C++ 程式架構</a></div>
+    <div class="done-row"><button type="button" class="btn" data-done="ch1">我讀完本章了</button><a href="game.html#ch1" target="_blank" rel="noopener">到遊戲練習第 1 章</a><a href="#ch2" data-go="ch2">下一章：C/C++ 程式架構</a></div>
   </div>
 </section>
 `.trim());

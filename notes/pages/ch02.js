@@ -460,7 +460,7 @@ Bread	45
       </div>
       <div class="fb">return 是保留字，不能當變數名稱。Return 的 R 是大寫，對編譯器來說是不同的字，所以可以用（只是很容易搞混，不建議）。</div>
     </div><!--/quiz-->
-    <div class="done-row"><button type="button" class="btn" data-done="ch2">我讀完本章了</button><a href="#ch3" data-go="ch3">下一章：變數與常數</a></div>
+    <div class="done-row"><button type="button" class="btn" data-done="ch2">我讀完本章了</button><a href="game.html#ch2" target="_blank" rel="noopener">到遊戲練習第 2 章</a><a href="#ch3" data-go="ch3">下一章：變數與常數</a></div>
   </div>
 </section>
 `.trim());

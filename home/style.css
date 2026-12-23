@@ -1,0 +1,24 @@
+:root{--bg:#eef0eb;--surface:#fcfcfa;--ink:#1b2430;--ink2:#4e5965;--ink3:#878f98;--line:#d5dad2;--seal:#a8342a;--seal2:#8c2a22;
+  --serif:"Noto Serif TC","Songti TC","PMingLiU",serif;--sans:"Noto Sans TC","Microsoft JhengHei","PingFang TC",system-ui,sans-serif}
+@supports (color:light-dark(#000,#fff)){:root{color-scheme:light dark;--bg:light-dark(#eef0eb,#14181d);--surface:light-dark(#fcfcfa,#1b2027);--ink:light-dark(#1b2430,#e6e9ec);--ink2:light-dark(#4e5965,#a9b1ba);--ink3:light-dark(#878f98,#6f7882);--line:light-dark(#d5dad2,#2f3741);--seal:light-dark(#a8342a,#c9493d)}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 var(--sans)}
+main{max-width:860px;margin:0 auto;padding:56px 22px 48px}
+.hero{display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center;margin-bottom:40px}
+.hero img{width:clamp(120px,20vw,180px);height:auto;display:block}
+h1{font:900 clamp(30px,5.4vw,46px)/1.2 var(--serif);margin:0 0 10px;letter-spacing:.02em}
+.hero p{margin:0;color:var(--ink2);max-width:32em}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{display:flex;flex-direction:column;gap:6px;padding:24px 24px 22px;background:var(--surface);border-radius:14px;box-shadow:inset 0 0 0 1px var(--line);color:inherit;text-decoration:none;transition:box-shadow .15s}
+.card:hover{box-shadow:inset 0 0 0 1.5px var(--ink3)}
+.card:focus-visible{outline:2px solid var(--seal);outline-offset:3px}
+.card .n{width:38px;height:38px;border-radius:6px;display:grid;place-items:center;font:900 19px/1 var(--serif);color:#fff;background:var(--seal);transform:rotate(-3deg);margin-bottom:8px}
+.card .n.o{background:transparent;color:var(--seal);box-shadow:inset 0 0 0 1.5px var(--seal);transform:none}
+.card h2{font:700 22px/1.35 var(--serif);margin:0}
+.card p{margin:0;color:var(--ink2);font-size:15px}
+.card span.go{margin-top:10px;font-weight:700;color:var(--seal)}
+h3{font:700 19px/1.4 var(--serif);margin:42px 0 10px}
+ol{margin:0;padding-left:1.3em;color:var(--ink2)}
+ol li{margin-bottom:6px}ol b{color:var(--ink)}
+footer{margin-top:40px;color:var(--ink3);font-size:13px}
+@media(max-width:640px){.hero,.two{grid-template-columns:1fr}.hero{gap:14px}}

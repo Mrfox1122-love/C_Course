@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-lang="c" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>程式設計實習 · C / C++ 從零開始</title>
+<meta name="claude:search" content="給高職一年級的 C 語言入門互動講義，九章從程式設計概念、Code::Blocks、變數、運算子、迴圈、陣列指標、函式到結構與類別。讀者可以一鍵切換 C 或 C++ 版本的程式碼，逐步展開例題，做隨堂小測和綜合題庫。版面是白底的編輯式講義，左側章節目錄，程式區有執行結果。">
+<link rel="stylesheet" href="notes/style.css">
+</head>
+<body>
+<div class="prog"><i id="progBar"></i></div>
+<header class="topbar">
+  <button type="button" class="menu-btn" id="menuBtn" aria-label="目錄">目錄</button>
+  <span class="topbar-title">程式設計實習</span>
+  <div class="lang-switch small" role="group" aria-label="語言版本">
+    <button type="button" data-setlang="c">C</button><button type="button" data-setlang="cpp">C++</button>
+  </div>
+</header>
+<aside class="side" id="side">
+  <div class="brand">
+    <div class="brand-kicker">程式設計實習 · 高一</div>
+    <h1>C / C++<br>從零開始</h1>
+    <div class="brand-prog"><span id="doneCount">0</span> / 9 章完成</div>
+  </div>
+  <div class="lang-box">
+    <div class="lang-box-lab">程式碼版本</div>
+    <div class="lang-switch" role="group" aria-label="語言版本">
+      <button type="button" data-setlang="c">C 語言</button><button type="button" data-setlang="cpp">C++</button>
+    </div>
+    <p class="lang-hint">全站範例一起切換</p>
+  </div>
+  <nav class="nav">
+    <div class="nav-group">
+      <div class="nav-lab">開始</div>
+      <a href="#home" data-go="home"><span class="nx">00</span>總覽與學習方法<span class="ck"></span></a>
+    </div>
+    <div class="nav-group">
+      <div class="nav-lab">基礎：寫出第一支程式</div>
+      <a href="#ch1" data-go="ch1"><span class="nx">01</span>工場安全與程式應用<span class="ck" data-ck="ch1"></span></a>
+      <a href="#ch2" data-go="ch2"><span class="nx">02</span>C/C++ 程式架構<span class="ck" data-ck="ch2"></span></a>
+      <a href="#ch3" data-go="ch3"><span class="nx">03</span>變數與常數<span class="ck" data-ck="ch3"></span></a>
+      <a href="#ch4" data-go="ch4"><span class="nx">04</span>資料型態<span class="ck" data-ck="ch4"></span></a>
+      <a href="#ch5" data-go="ch5"><span class="nx">05</span>運算式與運算子<span class="ck" data-ck="ch5"></span></a>
+    </div>
+    <div class="nav-group">
+      <div class="nav-lab">進階：控制與結構</div>
+      <a href="#ch6" data-go="ch6"><span class="nx">06</span>流程指令及迴圈<span class="ck" data-ck="ch6"></span></a>
+      <a href="#ch7" data-go="ch7"><span class="nx">07</span>陣列及指標<span class="ck" data-ck="ch7"></span></a>
+      <a href="#ch8" data-go="ch8"><span class="nx">08</span>公用函式及函式<span class="ck" data-ck="ch8"></span></a>
+      <a href="#ch9" data-go="ch9"><span class="nx">09</span>結構及類別<span class="ck" data-ck="ch9"></span></a>
+    </div>
+    <div class="nav-group">
+      <div class="nav-lab">練習</div>
+      <a href="game.html" target="_blank" rel="noopener"><span class="nx">▶</span>狐狸的 C 語言課（練習遊戲）<span class="ck"></span></a>
+    </div>
+    <div class="nav-group">
+      <div class="nav-lab">考前收斂</div>
+      <a href="#cheat" data-go="cheat"><span class="nx">A</span>速查與常見錯誤<span class="ck"></span></a>
+      <a href="#drill" data-go="drill"><span class="nx">B</span>綜合練習題庫<span class="ck"></span></a>
+    </div>
+  </nav>
+  <div class="side-foot">
+    <button type="button" class="theme-btn" id="themeBtn">切換深色</button>
+  </div>
+</aside>
+<div class="scrim" id="scrim"></div>
+<main class="main" id="main"></main>
+<script src="notes/pages/loader.js"></script>
+<script src="notes/pages/home.js"></script>
+<script src="notes/pages/ch01.js"></script>
+<script src="notes/pages/ch02.js"></script>
+<script src="notes/pages/ch03.js"></script>
+<script src="notes/pages/ch04.js"></script>
+<script src="notes/pages/ch05.js"></script>
+<script src="notes/pages/ch06.js"></script>
+<script src="notes/pages/ch07.js"></script>
+<script src="notes/pages/ch08.js"></script>
+<script src="notes/pages/ch09.js"></script>
+<script src="notes/pages/cheat.js"></script>
+<script src="notes/pages/drill.js"></script>
+<script src="notes/app.js"></script>
+</body>
+</html>

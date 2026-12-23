@@ -554,7 +554,7 @@ pay =    121.5</pre></div></div></details>
       </div>
       <div class="fb">cin 搭配 &gt;&gt;，每個變數前都要一個 &gt;&gt;。B 的逗號會讓 b 沒被讀到。</div>
     </div><!--/quiz-->
-    <div class="done-row"><button type="button" class="btn" data-done="ch3">我讀完本章了</button><a href="#ch4" data-go="ch4">下一章：資料型態</a></div>
+    <div class="done-row"><button type="button" class="btn" data-done="ch3">我讀完本章了</button><a href="game.html#ch3" target="_blank" rel="noopener">到遊戲練習第 3 章</a><a href="#ch4" data-go="ch4">下一章：資料型態</a></div>
   </div>
 </section>
 `.trim());
