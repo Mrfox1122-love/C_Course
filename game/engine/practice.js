@@ -78,6 +78,7 @@ function endLesson(win){
     else { const p = S.ch[L.id] || { stars:0, plays:0 }; p.stars = Math.max(p.stars, stars); p.plays = (p.plays || 0) + 1; S.ch[L.id] = p; }
   }
   S.xp += gained; save();
+  window.track?.('practice', { ch:boss ? 0 : L.id, win, stars, miss:L.mistakes });
   const lv = lvInfo(S.xp).lv, up = lv > L.lvl0;
   const got = checkBadges();
   const nextId = !boss && L.id < 9 && unlocked(L.id + 1) ? L.id + 1 : null;

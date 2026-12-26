@@ -115,6 +115,7 @@ function endRush(){
   const id = R.id, c = CH[id - 1], prev = S.rush[id] || 0, rec = R.score > prev;
   if (rec) S.rush[id] = R.score;
   const gained = Math.round(R.score / 5); S.xp += gained; save();
+  window.track?.('rush', { ch:id, score:R.score, right:R.right, total:R.right + R.wrong });
   const got = checkBadges();
   const lv = lvInfo(S.xp).lv;
   app.innerHTML = topBar() + `<section class="res">${rec && R.score > 0 ? '<div class="stamp">新高</div>' : ''}<h2>${rec && R.score > 0 ? '新紀錄' : '時間到'}</h2><p class="lead">${esc(c.rush.title)}</p>

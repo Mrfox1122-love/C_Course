@@ -99,6 +99,7 @@ function finishLearn(){
   rec.done = true; rec.at = 0;
   if (first) S.xp += 40;
   save(); T = null;
+  window.track?.('learn', { ch:id });
   const got = checkBadges();
   const c = CH[id - 1];
   app.innerHTML = topBar() + `<section class="res"><div class="stamp">學完</div><h2>第${NUM[id]}章 學完了</h2><p class="lead">${esc(c.title)}的觀念都看過一遍了。接著做練習，把剛學的用出來。</p>

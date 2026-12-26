@@ -139,7 +139,7 @@
     });
   }
   $$('[data-done]').forEach(function (b) {
-    b.addEventListener('click', function () { done[b.dataset.done] = !done[b.dataset.done]; store.set('done', done); paintDone(); });
+    b.addEventListener('click', function () { done[b.dataset.done] = !done[b.dataset.done]; store.set('done', done); paintDone(); if (window.track && done[b.dataset.done]) window.track('read', { ch: +b.dataset.done.replace(/\D/g, '') }); });
   });
   paintDone();
 
